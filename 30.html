@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic CSS Food Cards</title>
+  <link rel="stylesheet" href="style.css"> <!-- External CSS -->
+
+  <style>
+    /* Internal CSS for Burger Card */
+    .card-internal {
+      width: 250px;
+      border: 1px solid black;
+      background-color: #fff;
+      margin: 10px auto;
+      text-align: center;
+    }
+    .card-internal img {
+      width: 100%;
+      height: 150px;
+    }
+    .card-internal .title {
+      background-color: orange;
+      color: white;
+      padding: 5px;
+      font-weight: bold;
+    }
+    .card-internal .desc {
+      padding: 10px;
+      font-size: 13px;
+    }
+
+    body {
+      font-family: sans-serif;
+      background-color: #eee;
+    }
+    h1 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🍴 Basic CSS Food Cards</h1>
+
+  <!--  Inline CSS Card -->
+  <div style="width:250px; border:1px solid black; background-color:#fff; margin:10px auto; text-align:center;">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.MYaMUnECpVpCjrahULq2owHaDs?pid=Api&P=0&h=180" alt="Pizza" style="width:100%; height:150px;">
+    <div style="background-color:orange; color:white; padding:5px; font-weight:bold;">Spicy Veggie Pizza</div>
+    <div style="padding:10px; font-size:13px;">Crispy crust, roasted veggies, and melted cheese. A timeless favorite!</div>
+  </div>
+
+  <!--  Internal CSS Card -->
+  <div class="card-internal">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.Y2mMyXzFxP4dHOXd3KrHBgHaE8?pid=Api&P=0&h=180" alt="Burger">
+    <div class="title">Cheesy Chicken Burger</div>
+    <div class="desc">Grilled chicken, cheddar, lettuce, and smoky sauce. Juicy and satisfying!</div>
+  </div>
+
+  <!-- External CSS Card -->
+  <div class="card-external">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.tR8UT3XPXadmMXPcJZhIHQHaHa?pid=Api&P=0&h=180" alt="Noodles">
+    <div class="title">Garlic Butter Noodles</div>
+    <div class="desc">Soft noodles tossed in garlic butter and herbs. Simple and flavorful!</div>
+  </div>
+
+</body>
+</html>
